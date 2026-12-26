@@ -37,7 +37,7 @@ interface CatalogContextType {
   importCatalogJSON: (jsonStr: string) => boolean;
 }
 
-const STORAGE_KEY = 'winksplit_catalog_v5';
+const STORAGE_KEY = 'winksplit_catalog_v6';
 const QUOTE_STORAGE_KEY = 'winksplit_quote_items_v1';
 
 const initialFilterState: FilterState = {
